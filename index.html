@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2022 개정 교육과정 총론 — 마이스터고(산업수요 맞춤형 고등학교)</title>
+  <style>
+    @font-face {
+      font-family: "BusanDandiGothicB";
+      src: url("./부산단디고딕B.ttf") format("truetype");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --frame-white: #ffffff;
+      --sky-top: #e7d3ae;
+      --sky-horizon: #f5ddaf;
+      --canvas-cream: #f9f2e1;
+      --card-cream: #fffdf7;
+      --olive-display: #6d8345;
+      --meadow-sunlit: #768f55;
+      --meadow-mid: #637543;
+      --meadow-shadow: #506039;
+      --meadow-fg: #5c6c39;
+      --mist-sage: #a2a88c;
+      --umber-dark: #32291b;
+      --cream-hi: #d4c489;
+      --micro-ink: #f3f1e8;
+      --corner-ink: #5a5847;
+      --sage-tint: #ecf0e3;
+      --alt-cream: #f4ecd8;
+      --stamp-bg: #faf5e8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px;
+      background: var(--frame-white);
+      color: var(--umber-dark);
+      font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+      line-height: 1.6;
+      word-break: keep-all;
+    }
+
+    .display-font {
+      font-family: "BusanDandiGothicB", "Malgun Gothic", sans-serif;
+    }
+
+    /* Gallery Outer Container */
+    .gallery-shell {
+      max-width: 1240px;
+      margin: 0 auto;
+      background: var(--canvas-cream);
+      border: 1.5px solid var(--sky-top);
+      box-shadow: 0 20px 50px rgba(50, 41, 27, 0.08);
+      overflow: hidden;
+    }
+
+    /* Corner Micro-Nav */
+    .micro-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 16px 32px;
+      background: var(--sky-top);
+      font-size: 12px;
+      letter-spacing: 0.05em;
+      color: var(--corner-ink);
+    }
+
+    .micro-nav {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .micro-nav a {
+      color: var(--corner-ink);
+      text-decoration: none;
+      font-weight: 700;
+      transition: color 0.15s;
+    }
+
+    .micro-nav a:hover {
+      color: var(--olive-display);
+    }
+
+    /* Hero Landscape Section */
+    .hero {
+      background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-horizon) 36%, var(--meadow-sunlit) 36.2%, var(--meadow-mid) 76%, var(--meadow-fg) 100%);
+      padding: 28px 32px 44px 32px;
+      position: relative;
+      text-align: center;
+    }
+
+    .hero-kicker {
+      font-family: "BusanDandiGothicB", "Malgun Gothic", sans-serif;
+      font-size: 15px;
+      color: var(--olive-display);
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+
+    .hero-title {
+      font-family: "BusanDandiGothicB", "Malgun Gothic", sans-serif;
+      font-size: clamp(2.6rem, 6.2vw, 4.8rem);
+      line-height: 1.08;
+      margin: 0 auto 38px auto;
+      color: var(--olive-display);
+      letter-spacing: -0.04em;
+      text-shadow: -5px 7px 0 rgba(80, 96, 57, 0.42);
+    }
+
+    .hero-sub {
+      color: var(--micro-ink);
+      font-size: 16.5px;
+      font-weight: 700;
+      max-width: 780px;
+      margin: 0 auto 22px auto;
+      line-height: 1.55;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: 6px;
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: transform 0.15s, background 0.15s, box-shadow 0.15s;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(50, 41, 27, 0.18);
+    }
+
+    .btn-primary {
+      background: var(--sky-horizon);
+      color: var(--umber-dark);
+      border-color: var(--cream-hi);
+    }
+
+    .btn-outline {
+      background: rgba(243, 241, 232, 0.14);
+      color: var(--micro-ink);
+      border-color: var(--micro-ink);
+    }
+
+    .mist-band {
+      height: 22px;
+      background: linear-gradient(180deg, rgba(162, 168, 140, 0) 0%, rgba(162, 168, 140, 0.65) 50%, rgba(162, 168, 140, 0) 100%);
+      margin: 12px -32px 18px -32px;
+    }
+
+    .hero-stamps {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 11.5px;
+      color: var(--micro-ink);
+    }
+
+    .stamp-box {
+      border: 1px solid var(--micro-ink);
+      padding: 6px 12px;
+      font-family: "BusanDandiGothicB", "Malgun Gothic", sans-serif;
+      letter-spacing: 0.04em;
+    }
+
+    /* Main Content Sections */
+    .content {
+      padding: 36px 32px 44px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 42px;
+    }
+
+    .section-head {
+      border-bottom: 2px solid var(--mist-sage);
+      padding-bottom: 10px;
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .section-kicker {
+      font-family: "BusanDandiGothicB", "Malgun Gothic", sans-serif;
+      font-size: 12px;
+      color: var(--corner-ink);
+      letter-spacing: 0.05em;
+    }
+
+    .section-title {
+      font-family: "BusanDandiGothicB", "Malgun Gothic", sans-serif;
+      font-size: 24px;
+      color: var(--olive-display);
+      margin: 2px 0 0 0;
+    }
+
+    .section-ref {
+      font-size: 12.5px;
+      color: var(--corner-ink);
+    }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .kpi-card {
+      background: var(--card-cream);
+      border: 1px solid var(--mist-sage);
+      border-top: 5px solid var(--meadow-sunlit);
+      border-radius: 10px;
+      padding: 18px;
+    }
+
+    .kpi-label {
+      font-family: "BusanDandiGothicB", "Malgun Gothic", sans-serif;
+      font-size: 12.5px;
+      color: var(--corner-ink);
+      margin-bottom: 6px;
+    }
+
+    .kpi-value {
+      font-family: "BusanDandiGothicB", "Malgun Gothic", sans-serif;
+      font-size: 24px;
+      color: var(--olive-display);
+      margin-bottom: 6px;
+    }
+
+    .kpi-desc {
+      font-size: 13px;
+      color: var(--umber-dark);
+    }
+
+    /* Media Hub (MP4 + PDF) */
+    .media-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .card {
+      background: var(--card-cream);
+      border: 1px solid var(--mist-sage);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .card h3 {
+      font-family: "BusanDandiGothicB", "Malgun Gothic", sans-serif;
+      font-size: 18px;
+      color: var(--olive-display);
+      margin: 0 0 12px 0;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--mist-sage);
+    }
+
+    video {
+      width: 100%;
+      border-radius: 8px;
+      border: 1px solid var(--mist-sage);
+      background: var(--umber-dark);
+      display: block;
+    }
+
+    .chapter-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 12px;
+    }
+
+    .chapter-btn {
+      background: var(--stamp-bg);
+      border: 1px solid var(--cream-hi);
+      color: var(--umber-dark);
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .chapter-btn:hover,
+    .chapter-btn.active {
+      background: var(--olive-display);
+      color: var(--micro-ink);
+      border-color: var(--olive-display);
+    }
+
+    .pdf-box {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .pdf-frame {
+      width: 100%;
+      height: 290px;
+      border: 1px solid var(--mist-sage);
+      border-radius: 8px;
+      background: #ffffff;
+    }
+
+    /* Interactive Controls */
+    .tab-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .tab-btn {
+      background: var(--stamp-bg);
+      border: 1px solid var(--cream-hi);
+      color: var(--umber-dark);
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .tab-btn.active {
+      background: var(--olive-display);
+      color: var(--micro-ink);
+      border-color: var(--olive-display);
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      background: var(--card-cream);
+    }
+
+    th, td {
+      border: 1px solid var(--mist-sage);
+      padding: 10px 12px;
+      vertical-align: middle;
+    }
+
+    th {
+      background: var(--sky-top);
+      font-family: "BusanDandiGothicB", "Malgun Gothic", sans-serif;
+      color: var(--umber-dark);
+      text-align: center;
+    }
+
+    tr.highlight-row td {
+      background: var(--sage-tint);
+      font-weight: 700;
+      color: var(--olive-display);
+    }
+
+    tr.alt-row td {
+      background: var(--alt-cream);
+    }
+
+    .center { text-align: center; }
+
+    /* Credit Simulator */
+    .sim-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 20px;
+    }
+
+    .stack-bar {
+      height: 28px;
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      border: 1px solid var(--mist-sage);
+      margin: 12px 0;
+    }
+
+    .seg {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #ffffff;
+      transition: width 0.25s ease;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    .slider-row {
+      display: grid;
+      grid-template-columns: 140px 1fr 70px;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      font-size: 13.5px;
+    }
+
+    input[type="range"] {
+      accent-color: var(--olive-display);
+      width: 100%;
+    }
+
+    .status-pill {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .status-ok {
+      background: var(--sage-tint);
+      color: var(--olive-display);
+      border: 1px solid var(--meadow-sunlit);
+    }
+
+    .status-warn {
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fcd34d;
+    }
+
+    /* 17 Subject Groups */
+    .search-input {
+      width: 100%;
+      max-width: 360px;
+      padding: 9px 14px;
+      border: 1.5px solid var(--mist-sage);
+      border-radius: 8px;
+      background: var(--card-cream);
+      color: var(--umber-dark);
+      font-size: 14px;
+      margin-bottom: 14px;
+    }
+
+    .pill-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+      gap: 10px;
+    }
+
+    .subj-pill {
+      background: var(--stamp-bg);
+      border: 1px solid var(--cream-hi);
+      border-radius: 8px;
+      padding: 11px 12px;
+      text-align: center;
+      font-family: "BusanDandiGothicB", "Malgun Gothic", sans-serif;
+      font-size: 13.5px;
+      color: var(--umber-dark);
+      transition: transform 0.15s, border-color 0.15s;
+    }
+
+    .subj-pill:hover {
+      transform: translateY(-2px);
+      border-color: var(--olive-display);
+      color: var(--olive-display);
+    }
+
+    .callout-amber {
+      background: var(--stamp-bg);
+      border: 1px solid var(--cream-hi);
+      border-left: 6px solid var(--olive-display);
+      border-radius: 0 10px 10px 0;
+      padding: 16px 20px;
+      margin-bottom: 16px;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    ul.clean-list {
+      margin: 0;
+      padding-left: 20px;
+      font-size: 14px;
+    }
+
+    ul.clean-list li {
+      margin-bottom: 8px;
+    }
+
+    /* Footer */
+    .gallery-footer {
+      background: var(--meadow-mid);
+      color: var(--micro-ink);
+      padding: 18px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    @media (max-width: 920px) {
+      body { padding: 10px; }
+      .kpi-grid, .media-grid, .sim-grid, .two-col {
+        grid-template-columns: 1fr;
+      }
+      .micro-topbar, .hero, .content, .gallery-footer {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="gallery-shell">
+
+    <!-- Top Micro Metadata & Navigation -->
+    <header class="micro-topbar">
+      <div class="display-font">2022 REVISED CURRICULUM · MEISTER HIGH</div>
+      <nav class="micro-nav">
+        <a href="#media">영상·PDF</a>
+        <a href="#system">체제 개편</a>
+        <a href="#changes">2015 vs 2022</a>
+        <a href="#credits">학점 계산기</a>
+        <a href="#subjects">17개 교과(군)</a>
+        <a href="#autonomy">단독 특례·지원</a>
+      </nav>
+      <div>고시 제2022-33호 [별책 1]</div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+      <div class="hero-kicker">2022 개정 교육과정 총론 시안 개발 연구</div>
+      <h1 class="hero-title">마이스터고 교육과정</h1>
+      <p class="hero-sub">
+        산업수요 맞춤형 고등학교의 지위, 192학점 배당 기준, NCS 기반 직무교육 및 단독 자율권 특례를 한눈에 탐색하고 정리 PDF와 모션그래픽 영상을 바로 확인하세요.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="./2022_개정_교육과정_총론_마이스터고_관련_내용_정리.pdf" download="2022_개정_교육과정_총론_마이스터고_관련_내용_정리.pdf">
+          ⬇ 정리 PDF 다운로드
+        </a>
+        <a class="btn btn-outline" href="#media">▶ 모션그래픽 영상 보기</a>
+      </div>
+      <div class="mist-band"></div>
+      <div class="hero-stamps">
+        <div class="stamp-box">SPECIAL PURPOSE HIGH · 특수목적고 유지</div>
+        <div class="display-font">2025. 03. 01. 고1부터 순차 적용</div>
+        <div class="stamp-box">NCS &amp; AUTONOMY · 산업수요 연계 자율권</div>
+      </div>
+    </section>
+
+    <main class="content">
+
+      <!-- KPI Overview -->
+      <section>
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">고교 체제상 지위</div>
+            <div class="kpi-value">특수목적고 유지</div>
+            <div class="kpi-desc">2025년 체제 개편 후에도 과학·예술·체육고와 함께 특목고 지위 유지</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">총 이수 학점</div>
+            <div class="kpi-value">192학점</div>
+            <div class="kpi-desc">교과(군) 174학점 + 창의적 체험활동 18학점(288시간)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">필수 이수 학점</div>
+            <div class="kpi-value">보통 64 / 전문 80</div>
+            <div class="kpi-desc">자율 이수 30학점 별도 (일반고·특목고 기준에서 제외)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">적용 일정 (고시 부칙)</div>
+            <div class="kpi-value">2025. 3. 1.~</div>
+            <div class="kpi-desc">2025년 고1, 2026년 고2, 2027년 고3 연차적 적용</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Media Hub: MP4 Motion Graphic + PDF Download & Preview -->
+      <section id="media">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">01. MOTION GRAPHIC &amp; PDF</div>
+            <h2 class="section-title">모션그래픽 영상 재생 및 정리 PDF 다운로드</h2>
+          </div>
+          <div class="section-ref">1920×1080 Full HD (43.5초) · 경쾌한 BGM 포함</div>
+        </div>
+
+        <div class="media-grid">
+          <div class="card">
+            <h3>모션그래픽 발표 영상 (MP4)</h3>
+            <video id="motionVideo" controls preload="auto">
+              <source src="./마이스터고_2022개정교육과정_모션그래픽.mp4" type="video/mp4" />
+              브라우저가 HTML5 비디오 재생을 지원하지 않습니다.
+            </video>
+            <div class="chapter-list" id="chapterList">
+              <button class="chapter-btn active" data-time="0">1. 표지 (0:00)</button>
+              <button class="chapter-btn" data-time="4.8">2. 개요·지표 (0:05)</button>
+              <button class="chapter-btn" data-time="9.8">3. 체제 개편 (0:10)</button>
+              <button class="chapter-btn" data-time="14.8">4. 2015 vs 2022 (0:15)</button>
+              <button class="chapter-btn" data-time="20.3">5. 17개 교과(군) (0:20)</button>
+              <button class="chapter-btn" data-time="25.3">6. 학점 배당표 (0:25)</button>
+              <button class="chapter-btn" data-time="31.3">7. 단독 특례 (0:31)</button>
+              <button class="chapter-btn" data-time="37.3">8. 지원·요약 (0:37)</button>
+            </div>
+          </div>
+
+          <div class="card pdf-box">
+            <div>
+              <h3>정리 PDF 원문 보기 및 다운로드</h3>
+              <p style="font-size:13.5px; margin:0 0 12px 0;">
+                총론 연구보고서(2022.12.)와 부록 최종 고시본에서 추출한 마이스터고 관련 전체 정리본(4쪽)입니다.
+              </p>
+              <iframe class="pdf-frame" src="./2022_개정_교육과정_총론_마이스터고_관련_내용_정리.pdf" title="마이스터고 정리 PDF 미리보기"></iframe>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a class="btn btn-primary" style="flex:1; justify-content:center;" href="./2022_개정_교육과정_총론_마이스터고_관련_내용_정리.pdf" download="2022_개정_교육과정_총론_마이스터고_관련_내용_정리.pdf">
+                ⬇ PDF 파일 다운로드
+              </a>
+              <a class="btn btn-outline" style="color:var(--umber-dark); border-color:var(--mist-sage);" href="./2022_개정_교육과정_총론_마이스터고_관련_내용_정리.pdf" target="_blank" rel="noopener">
+                새 창으로 열기
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- System Reform Interactive Comparison -->
+      <section id="system">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">02. HIGH SCHOOL SYSTEM REFORM</div>
+            <h2 class="section-title">고교 체제 개편과 마이스터고의 위상</h2>
+          </div>
+          <div class="section-ref">보고서 p.151, p.154 &lt;표 Ⅲ-18&gt; / 고시본 p.23</div>
+        </div>
+
+        <div class="card">
+          <div class="tab-bar">
+            <button class="tab-btn active" data-era="after">2025년 3월 이후 (개편 예정)</button>
+            <button class="tab-btn" data-era="before">2025년 3월 이전 (현행)</button>
+            <button class="tab-btn" data-era="both">전후 한눈에 비교</button>
+          </div>
+          <div id="eraContainer"></div>
+          <p style="font-size:12.5px; color:var(--corner-ink); margin:12px 0 0 0;">
+            ※ 일반고 및 과학·예술·체육 계열 특목고 학점 배당 기준(&lt;표 3&gt;) 제목에 <strong>‘(산업수요 맞춤형 고등학교 제외)’</strong>가 명시되어, 마이스터고는 특성화고와 함께 별도의 전문교과 중심 학점 배당 기준(&lt;표 4&gt;)을 적용받습니다.
+          </p>
+        </div>
+      </section>
+
+      <!-- 2015 vs 2022 Filterable Table -->
+      <section id="changes">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">03. 2015 VS 2022 REVISION</div>
+            <h2 class="section-title">2015 개정 vs 2022 개정 교육과정 주요 변화</h2>
+          </div>
+          <div class="section-ref">보고서 Ⅲ장 (p.79~164)</div>
+        </div>
+
+        <div class="tab-bar" id="changeFilters">
+          <button class="tab-btn active" data-cat="all">전체 (6)</button>
+          <button class="tab-btn" data-cat="curriculum">교육과정·교과</button>
+          <button class="tab-btn" data-cat="eval">설계·평가</button>
+          <button class="tab-btn" data-cat="support">국가·교육청 지원</button>
+        </div>
+
+        <table id="changesTable">
+          <thead>
+            <tr>
+              <th style="width:20%;">영역 (보고서 쪽)</th>
+              <th style="width:38%;">2015 개정 교육과정</th>
+              <th style="width:42%;">2022 개정 교육과정 (개선·변경 내용)</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+
+      <!-- Interactive Credit Simulator -->
+      <section id="credits">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">04. CREDIT ALLOCATION SIMULATOR</div>
+            <h2 class="section-title">학점 배당 기준 (&lt;표 4&gt;) 및 192학점 설계 시뮬레이터</h2>
+          </div>
+          <div class="section-ref">부록 고시본 p.24, p.26</div>
+        </div>
+
+        <div class="sim-grid">
+          <div class="card">
+            <h3>마이스터고 학점 구성 시뮬레이터</h3>
+            <p style="font-size:13px; margin:0 0 12px 0;">슬라이더를 움직여 총 192학점(교과 174 + 창체 18) 구성을 확인해 보세요.</p>
+
+            <div class="stack-bar" id="creditBar">
+              <div class="seg" id="segCommon" style="background:var(--meadow-sunlit); width:33.3%;">보통 64</div>
+              <div class="seg" id="segMajor" style="background:var(--olive-display); width:41.7%;">전문 80</div>
+              <div class="seg" id="segFree" style="background:var(--cream-hi); color:var(--umber-dark); width:15.6%;">자율 30</div>
+              <div class="seg" id="segAct" style="background:var(--meadow-shadow); width:9.4%;">창체 18</div>
+            </div>
+
+            <div class="slider-row">
+              <strong>보통 교과 (최소 64)</strong>
+              <input type="range" id="inCommon" min="50" max="90" value="64" />
+              <span id="valCommon" class="center display-font">64학점</span>
+            </div>
+            <div class="slider-row">
+              <strong>전문 교과 (최소 80)</strong>
+              <input type="range" id="inMajor" min="60" max="110" value="80" />
+              <span id="valMajor" class="center display-font">80학점</span>
+            </div>
+            <div class="slider-row">
+              <strong>자율 이수 (기준 30)</strong>
+              <input type="range" id="inFree" min="0" max="50" value="30" />
+              <span id="valFree" class="center display-font">30학점</span>
+            </div>
+            <div class="slider-row">
+              <strong>창의적 체험 (최소 18)</strong>
+              <input type="range" id="inAct" min="18" max="24" value="18" />
+              <span id="valAct" class="center display-font">18학점</span>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-top:14px;">
+              <div>
+                총 이수 학점: <strong id="totalCredits" class="display-font" style="font-size:20px; color:var(--olive-display);">192학점</strong>
+              </div>
+              <div id="creditStatus" class="status-pill status-ok">졸업 최소 기준(192학점) 충족</div>
+              <button class="tab-btn" id="resetSim" type="button">기본값(표 4) 초기화</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>일반고·특목고(&lt;표 3&gt;)와의 핵심 차이</h3>
+            <ul class="clean-list">
+              <li><strong>과학탐구실험1, 2 제외:</strong> 공통 과목에 포함되지 않음 (국·수·영 24, 한국사 6, 통합사회·통합과학 12, 체육 8, 예술 6, 기가/정보/제2외국어/한문/교양 8 = <strong>보통 교과 64학점</strong>)</li>
+              <li><strong>전문 교과 80학점 필수:</strong> 전체 교과(174학점)의 약 46% 비중</li>
+              <li><strong>초과 이수 범위 제한 (p.33 바)):</strong> 교과(군) 174학점 초과 이수 시 마이스터고는 <strong>전문 교과의 과목에 한하여</strong> 초과 이수 가능</li>
+              <li><strong>체육 교과 탄력 운영 (p.26 주 ④):</strong> 매 학기 이수가 원칙이나 <strong>현장 실습이 있는 학년에는 탄력적 운영</strong> 가능</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 17 Subject Groups Search -->
+      <section id="subjects">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">05. 17 VOCATIONAL SUBJECT GROUPS</div>
+            <h2 class="section-title">전문 교과 17개 교과(군) 탐색기</h2>
+          </div>
+          <div class="section-ref">부록 고시본 p.22, p.28~32 &lt;표 7&gt;</div>
+        </div>
+
+        <div class="card">
+          <p style="font-size:13.5px; margin:0 0 10px 0;">
+            전문 교과는 <strong>전문 공통 과목</strong>(성공적인 직업 생활, 노동 인권과 산업 안전 보건, 디지털과 직업 생활), <strong>전공 일반 과목</strong>, <strong>전공 실무 과목</strong>으로 구분됩니다.
+          </p>
+          <input type="text" id="subjSearch" class="search-input" placeholder="교과(군) 검색 (예: 기계, 전기, 정보, 바이오/화학...)" />
+          <div class="pill-grid" id="subjGrid"></div>
+        </div>
+      </section>
+
+      <!-- Autonomy & Support -->
+      <section id="autonomy">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">06. AUTONOMY &amp; SUPPORT</div>
+            <h2 class="section-title">마이스터고 단독 특례 및 지원 체계</h2>
+          </div>
+          <div class="section-ref">부록 고시본 p.36~37, p.41, p.44</div>
+        </div>
+
+        <div class="callout-amber">
+          <strong class="display-font" style="color:var(--olive-display); font-size:16px;">★ 마이스터고(산업수요 맞춤형 고등학교) 단독 특례 조항 (고시본 p.37, 4) 카))</strong>
+          <p style="margin:6px 0 0 0; font-weight:700; font-size:15px;">
+            “산업수요 맞춤형 고등학교는 산업계의 수요와 직접 연계된 맞춤형 교육과정 운영이 가능하도록 교육과정 편성·운영의 자율권을 부여하고, 이와 관련된 구체적인 사항은 시·도 교육감이 정하는 지침에 따른다.”
+          </p>
+        </div>
+
+        <div class="tab-bar" id="policyTabs">
+          <button class="tab-btn active" data-ptab="flex">편성·운영 유연성</button>
+          <button class="tab-btn" data-ptab="ncs">NCS·현장실습·안전</button>
+          <button class="tab-btn" data-ptab="sup">국가·교육청 지원</button>
+        </div>
+
+        <div class="card" id="policyContent"></div>
+      </section>
+
+    </main>
+
+    <footer class="gallery-footer">
+      <div>2022 개정 교육과정 총론 시안 개발 연구 (교육부-용역-2022-1) · 마이스터고 핵심 정리 웹페이지</div>
+      <div>포함 파일: index.html · 정리 PDF · 모션그래픽 MP4 · 부산단디고딕B.ttf</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Video Chapter Jump
+      const video = document.getElementById("motionVideo");
+      const chBtns = Array.from(document.querySelectorAll(".chapter-btn"));
+      chBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const t = parseFloat(btn.dataset.time || "0");
+          video.currentTime = t;
+          video.play().catch(() => {});
+          chBtns.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+        });
+      });
+
+      video.addEventListener("timeupdate", () => {
+        const cur = video.currentTime;
+        let activeBtn = chBtns[0];
+        for (const b of chBtns) {
+          if (cur >= parseFloat(b.dataset.time || "0")) activeBtn = b;
+        }
+        chBtns.forEach((b) => b.classList.toggle("active", b === activeBtn));
+      });
+
+      // 2. High School System Reform Toggle
+      const eraContainer = document.getElementById("eraContainer");
+      const eraBtns = Array.from(document.querySelectorAll("[data-era]"));
+      const eraViews = {
+        after: `
+          <table>
+            <thead><tr><th style="width:28%;">학교 유형</th><th>2025년 3월 이후 (개편 예정)</th></tr></thead>
+            <tbody>
+              <tr><td class="center"><strong>일반고</strong></td><td>기존 일반고 + 외국어고·국제고·자사고·자공고 전환 통합</td></tr>
+              <tr class="highlight-row"><td class="center">특수목적고</td><td>과학고, 예술고, 체육고, <strong>마이스터고 유지</strong></td></tr>
+              <tr><td class="center"><strong>특성화고 / 영재학교</strong></td><td>특성화고, 영재학교 (현행 유지)</td></tr>
+            </tbody>
+          </table>`,
+        before: `
+          <table>
+            <thead><tr><th style="width:28%;">학교 유형</th><th>2025년 3월 이전 (현행)</th></tr></thead>
+            <tbody>
+              <tr><td class="center"><strong>일반고 / 자율고</strong></td><td>일반고, 자율고(자율형 사립고, 자율형 공립고)</td></tr>
+              <tr class="highlight-row"><td class="center">특수목적고</td><td>외국어고, 국제고, 과학고, 예술고, 체육고, <strong>마이스터고</strong></td></tr>
+              <tr><td class="center"><strong>특성화고 / 영재학교</strong></td><td>특성화고, 영재학교</td></tr>
+            </tbody>
+          </table>`,
+        both: `
+          <table>
+            <thead><tr><th style="width:24%;">구분</th><th style="width:38%;">2025년 3월 이전 현행</th><th style="width:38%;">2025년 3월 이후 개편 예정</th></tr></thead>
+            <tbody>
+              <tr><td class="center"><strong>일반고 / 자율고</strong></td><td>일반고, 자율고(자사고, 자공고)</td><td>일반고 (외국어고·국제고·자사고·자공고 전환 통합)</td></tr>
+              <tr class="highlight-row"><td class="center">특수목적고</td><td>외국어고, 국제고, 과학고, 예술고, 체육고, 마이스터고</td><td>과학고, 예술고, 체육고, <strong>마이스터고 유지</strong></td></tr>
+              <tr><td class="center"><strong>특성화고 / 영재학교</strong></td><td>특성화고, 영재학교</td><td>특성화고, 영재학교 (현행 유지)</td></tr>
+            </tbody>
+          </table>`
+      };
+
+      function renderEra(key) {
+        eraContainer.innerHTML = eraViews[key] || eraViews.after;
+      }
+      eraBtns.forEach((b) => {
+        b.addEventListener("click", () => {
+          eraBtns.forEach((x) => x.classList.remove("active"));
+          b.classList.add("active");
+          renderEra(b.dataset.era);
+        });
+      });
+      renderEra("after");
+
+      // 3. 2015 vs 2022 Filterable Table
+      const changeData = [
+        { cat: "curriculum", area: "교육과정 구성의 중점 (p.28, p.79~83)", old: "‘바’항에 특성화고·마이스터고의 NCS 활용 기초·직무능력 함양 조항 별도 명시", neu: "과부하 방지·상위 개념 중심 서술 원칙에 따라 단독 항 제외 → ‘학습자 맞춤형 교육과정 체제 구축’으로 포괄" },
+        { cat: "eval", area: "설계의 원칙 (위원회, p.108~109)", old: "학교 교육과정 위원회에 산업계 ‘인사’ 참여 가능", neu: "위원회에 산업계 ‘전문가’ 참여 가능으로 용어 구체화 (고시본 p.8~9)" },
+        { cat: "eval", area: "평가 지침 (p.115~116)", old: "Ⅱ장 ‘평가’에 전문 교과Ⅱ 실무 과목의 능력단위 기준 평가 조항 수록", neu: "Ⅲ장 고교 기준(특성화고·마이스터고)으로 이동해 ‘전공 실무 과목 NCS 성취기준·능력단위 기준 평가’ 명시" },
+        { cat: "curriculum", area: "기본 사항 (교과 영역, p.120)", old: "보통 교과 4개 교과 영역과 전문 교과로 구분", neu: "4개 교과 영역 폐지 → 보통 교과와 전문 교과로 구분, 보통 교과에 공통 과목 개설" },
+        { cat: "support", area: "국가 수준 지원 (p.160~161)", old: "기준 학과별 NCS·직무분석 결과 기초 편성·운영 지원", neu: "‘학습자 맞춤교육 강화’ 영역에서 “학교의 특성 및 학과별 인력 양성 유형 고려” 내용 추가" },
+        { cat: "support", area: "교육청 수준 지원 (p.164)", old: "산업체 협력 시 학생의 ‘현장 실습’이 내실 있게 운영되도록 행·재정적 지원", neu: "‘학교의 교육 환경 조성’ 영역에서 “현장 실습과 전문교과 실습이 안전하고 내실 있게” 운영되도록 강화" },
+      ];
+      const tbody = document.querySelector("#changesTable tbody");
+      const filterBtns = Array.from(document.querySelectorAll("#changeFilters .tab-btn"));
+
+      function renderChanges(cat) {
+        const list = cat === "all" ? changeData : changeData.filter((d) => d.cat === cat);
+        tbody.innerHTML = list.map((d, i) => `
+          <tr class="${i % 2 === 1 ? "alt-row" : ""}">
+            <td><strong style="color:var(--olive-display);">${d.area}</strong></td>
+            <td>${d.old}</td>
+            <td>${d.neu}</td>
+          </tr>
+        `).join("");
+      }
+      filterBtns.forEach((b) => {
+        b.addEventListener("click", () => {
+          filterBtns.forEach((x) => x.classList.remove("active"));
+          b.classList.add("active");
+          renderChanges(b.dataset.cat);
+        });
+      });
+      renderChanges("all");
+
+      // 4. Credit Simulator
+      const inCommon = document.getElementById("inCommon");
+      const inMajor = document.getElementById("inMajor");
+      const inFree = document.getElementById("inFree");
+      const inAct = document.getElementById("inAct");
+
+      function updateSim() {
+        const c = +inCommon.value;
+        const m = +inMajor.value;
+        const f = +inFree.value;
+        const a = +inAct.value;
+        const tot = c + m + f + a;
+
+        document.getElementById("valCommon").textContent = c + "학점";
+        document.getElementById("valMajor").textContent = m + "학점";
+        document.getElementById("valFree").textContent = f + "학점";
+        document.getElementById("valAct").textContent = a + "학점";
+        document.getElementById("totalCredits").textContent = tot + "학점";
+
+        const segC = document.getElementById("segCommon");
+        const segM = document.getElementById("segMajor");
+        const segF = document.getElementById("segFree");
+        const segA = document.getElementById("segAct");
+        segC.style.width = ((c / tot) * 100).toFixed(1) + "%";
+        segM.style.width = ((m / tot) * 100).toFixed(1) + "%";
+        segF.style.width = ((f / tot) * 100).toFixed(1) + "%";
+        segA.style.width = ((a / tot) * 100).toFixed(1) + "%";
+        segC.textContent = "보통 " + c;
+        segM.textContent = "전문 " + m;
+        segF.textContent = f >= 10 ? "자율 " + f : f;
+        segA.textContent = "창체 " + a;
+
+        const st = document.getElementById("creditStatus");
+        const msgs = [];
+        if (c < 64) msgs.push("보통교과 최소 64학점 미달");
+        if (m < 80) msgs.push("전문교과 최소 80학점 미달");
+        if (tot < 192) msgs.push("총 이수학점 192학점 미달");
+        if (msgs.length === 0) {
+          st.className = "status-pill status-ok";
+          st.textContent = tot === 192 ? "표준 기준(192학점) 충족" : `졸업 최소 기준 충족 (+${tot - 192}학점 초과 이수)`;
+        } else {
+          st.className = "status-pill status-warn";
+          st.textContent = msgs.join(" · ");
+        }
+      }
+
+      [inCommon, inMajor, inFree, inAct].forEach((el) => el.addEventListener("input", updateSim));
+      document.getElementById("resetSim").addEventListener("click", () => {
+        inCommon.value = 64; inMajor.value = 80; inFree.value = 30; inAct.value = 18;
+        updateSim();
+      });
+      updateSim();
+
+      // 5. 17 Subject Groups Search
+      const groups = [
+        "경영·금융", "보건·복지", "문화·예술·디자인·방송", "미용", "관광·레저", "식품·조리",
+        "건축·토목", "기계", "재료", "화학 공업", "섬유·의류", "전기·전자",
+        "정보·통신", "환경·안전·소방", "농림·축산", "수산·해운", "융복합·지식 재산"
+      ];
+      const subjGrid = document.getElementById("subjGrid");
+      const subjSearch = document.getElementById("subjSearch");
+
+      function renderGroups(q) {
+        const filtered = groups.filter((g) => g.includes(q.trim()));
+        subjGrid.innerHTML = filtered.length
+          ? filtered.map((g) => `<div class="subj-pill">${g}</div>`).join("")
+          : `<div style="color:var(--corner-ink); font-size:14px;">검색 결과가 없습니다.</div>`;
+      }
+      subjSearch.addEventListener("input", (e) => renderGroups(e.target.value));
+      renderGroups("");
+
+      // 6. Policy Tabs
+      const policyContent = document.getElementById("policyContent");
+      const policyBtns = Array.from(document.querySelectorAll("#policyTabs .tab-btn"));
+      const policyViews = {
+        flex: `
+          <h3>학점제 및 학과·과목 편성 유연성 (고시본 p.33~37)</h3>
+          <ul class="clean-list">
+            <li><strong>고교학점제 공통 적용:</strong> 학기 단위 과목 이수, 출석률·학업성취율 반영 학점 취득 인정, 최소 성취수준 보장 예방·보충 지도</li>
+            <li><strong>초과 이수 범위 제한 (p.33 바)):</strong> 교과(군) 총 이수 학점(174학점) 초과 이수 시 마이스터고·특성화고는 <strong>전문 교과의 과목에 한하여</strong> 초과 이수 가능</li>
+            <li><strong>학과 개설 및 학생별 필수 학점 차등 (p.36 가)):</strong> 산업수요와 직업 변화 고려 학과 개설, 시·도 교육감 지침에 따라 학생 진로·발달 수준별 필수 이수 학점 차등 가능</li>
+            <li><strong>세부 전공·교체·신설 (p.36~37 나)~마), 차)):</strong> 2개 이상 교과(군) 선택 편성, 세부전공·부전공·자격 취득 과정 개설, 보통·전문 과목 교체, NCS 기반 고시 외 전공 실무 과목 신설 가능</li>
+          </ul>`,
+        ncs: `
+          <h3>NCS 기반 교수·학습, 현장 실습 및 안전 (고시본 p.36~37)</h3>
+          <ul class="clean-list">
+            <li><strong>NCS 기반 교육 및 능력단위 평가:</strong> 전공 실무 과목은 국가직무능력표준(NCS) 기반 필수(필요 시 능력단위 일부 선택 운영 가능), 성취기준 교수·학습 및 <strong>능력단위 기준 평가</strong> 실시</li>
+            <li><strong>현장 실습 운영 원칙 (p.37 바)):</strong> 산업체 기반 현장 실습은 <strong>학생이 참여 여부를 선택</strong>하도록 하고, 학교와 산업계가 프로그램을 공동 개발하며 과정·결과 평가</li>
+            <li><strong>산업안전보건 및 안전 조치 의무화 (p.37 사)):</strong> 실습 관련 과목 지도 전 수업 내용과 관련된 산업안전보건 교육 사전 실시 및 안전 장구 착용 등 안전 조치 필수</li>
+            <li><strong>창의적 체험활동 (p.37 아)):</strong> 진로 및 경력 개발, 인성 계발, 취업 역량 제고 목적 프로그램 운영</li>
+          </ul>`,
+        sup: `
+          <h3>국가 및 시·도 교육청 수준 지원 사항 (고시본 p.41, p.44)</h3>
+          <div class="two-col">
+            <div>
+              <strong>국가 수준의 지원 (학습자 맞춤교육 강화)</strong>
+              <p style="font-size:14px; margin-top:6px;">특성화 고등학교와 산업수요 맞춤형 고등학교가 기준 학과별 국가직무능력표준(NCS)이나 직무분석 결과에 기초하여 <strong>학교의 특성 및 학과별 인력 양성 유형을 고려하여</strong> 교육과정을 편성·운영할 수 있도록 지원한다.</p>
+            </div>
+            <div>
+              <strong>교육청 수준의 지원 (학교의 교육 환경 조성)</strong>
+              <p style="font-size:14px; margin-top:6px;">특성화 고등학교와 산업수요 맞춤형 고등학교가 산업체와 협력하여 특성화된 교육과정과 실습 과목을 편성·운영하는 경우, 학생의 <strong>현장 실습과 전문교과 실습이 안전하고 내실 있게 운영될 수 있도록</strong> 행·재정적 지원을 한다.</p>
+            </div>
+          </div>`
+      };
+
+      function renderPolicy(key) {
+        policyContent.innerHTML = policyViews[key] || policyViews.flex;
+      }
+      policyBtns.forEach((b) => {
+        b.addEventListener("click", () => {
+          policyBtns.forEach((x) => x.classList.remove("active"));
+          b.classList.add("active");
+          renderPolicy(b.dataset.ptab);
+        });
+      });
+      renderPolicy("flex");
+    })();
+  </script>
+</body>
+</html>
